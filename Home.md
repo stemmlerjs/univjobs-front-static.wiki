@@ -17,7 +17,7 @@ Install the node modules
 `npm i`
 
 
-1.) Clone and run the front-end-static folder
+2.) Clone and run the front-end-static folder
    
 `git clone  https://github.com/stemmlerjs/univjobs-front-static`
 

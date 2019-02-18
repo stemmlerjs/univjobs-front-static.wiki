@@ -1,7 +1,9 @@
 Welcome to the univjobs-front-static wiki!
 
 ### Get started:
-   
+
+This walkthrough to get setup assumes you have nodejs and npm installed. If not, please go to https://nodejs.org/en/
+
 1.) Clone and run the backend
    
 `git clone https://gitlab.com/univjobs/univjobs-back`
@@ -13,4 +15,6 @@ Go inside the folder
 Install the node modules
 
 `npm i`
+
+
   

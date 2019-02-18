@@ -28,4 +28,16 @@ Go inside the folder
 Install the node modules
 
 `npm i`
+
+**Run the backend script once**
+
+`migrate:dev`
+
+Run the univjobs-backend script
+
+`start:dev`
+
+Run the univjobs-front-static script
+
+`npm run develop`
   
